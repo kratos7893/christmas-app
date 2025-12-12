@@ -1,0 +1,134 @@
+:root{
+  --bg:#0b1220;
+  --card:#0f1b2b;
+  --accent:#c13b3b; /* rojo */
+  --accent2:#1b6b3a; /* verde */
+  --text:#f5f7fa;
+  --muted:#9fb0c0;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg, #081424 0%, #07121a 60%);
+  color:var(--text);
+  min-height:100vh;
+  position:relative;
+}
+
+/* Snow container absolute */
+.snow{
+  pointer-events:none;
+  position:fixed;
+  inset:0;
+  z-index:0;
+}
+
+/* Header */
+.site-header{
+  z-index:2;
+  position:sticky;
+  top:0;
+  background:linear-gradient(90deg, rgba(0,0,0,0.25), rgba(0,0,0,0.05));
+  backdrop-filter: blur(4px);
+  border-bottom:1px solid rgba(255,255,255,0.03);
+}
+.container{
+  max-width:1000px;
+  margin:0 auto;
+  padding:18px;
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+.logo{
+  margin:0;
+  font-size:1.4rem;
+  color:var(--accent);
+  text-shadow:0 2px 6px rgba(0,0,0,0.6);
+}
+.menu{
+  margin-left:auto;
+  display:flex;
+  gap:14px;
+}
+.menu a{
+  color:var(--text);
+  text-decoration:none;
+  padding:8px 12px;
+  border-radius:8px;
+  transition:all .18s;
+}
+.menu a:hover{
+  background:rgba(255,255,255,0.03);
+  transform:translateY(-2px);
+}
+
+/* Hero */
+.hero{
+  text-align:center;
+  padding:36px 12px;
+}
+.hero h2{margin:0 0 8px 0;color:var(--accent2)}
+.hero p{margin:0;color:var(--muted)}
+
+/* Card */
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.04));
+  border-radius:12px;
+  padding:18px;
+  margin:12px 0;
+  box-shadow: 0 6px 30px rgba(0,0,0,0.6);
+  z-index:2;
+}
+
+/* Table styling */
+.table-wrap{
+  overflow:auto;
+}
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:12px;
+  min-width:760px;
+}
+thead th{
+  text-align:left;
+  font-weight:700;
+  padding:12px 14px;
+  background: linear-gradient(90deg, rgba(193,59,59,0.12), rgba(27,107,58,0.08));
+  border-bottom:1px solid rgba(255,255,255,0.04);
+  color:var(--text);
+}
+tbody td{
+  padding:12px 14px;
+  border-bottom:1px dashed rgba(255,255,255,0.03);
+  color:var(--muted);
+}
+tbody tr:nth-child(odd){
+  background: rgba(255,255,255,0.01);
+}
+tbody tr:hover{
+  background: rgba(255,255,255,0.02);
+  transform:translateX(2px);
+}
+
+/* Footer */
+.site-footer{
+  margin-top:40px;
+  padding:18px 0;
+  text-align:center;
+  color:var(--muted);
+  z-index:2;
+}
+
+/* Responsive */
+@media (max-width:720px){
+  .menu{display:none}
+  .container{padding:12px}
+  table{min-width:600px}
+}
+
+/* small card */
+.card.small{max-width:700px;margin-left:auto;margin-right:auto}

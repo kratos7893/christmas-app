@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Regalos de Navidad 🎄</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="snow" id="snow"></div>
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Navidad & Regalos 🎁</h1>
+      <nav class="menu">
+        <a href="#">Inicio</a>
+        <a href="#gifts">Regalos</a>
+        <a href="#about">Sobre</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Bienvenido a la lista de regalos</h2>
+      <p>Encuentra ideas, precios y notas para el intercambio navideño.</p>
+    </section>
+
+    <section id="gifts" class="card">
+      <h3>Lista de regalos</h3>
+      <div class="table-wrap">
+        <table id="gifts-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Destinatario</th>
+              <th>Regalo</th>
+              <th>Precio (€)</th>
+              <th>Envoltorio</th>
+              <th>Nota</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Rellenado por app.js -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="about" class="card small">
+      <h3>Sobre esta aplicación</h3>
+      <p>Aplicación de ejemplo con PostgreSQL en Docker y frontend navideño.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Hecho con ❤️ para la época navideña · &copy; <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
